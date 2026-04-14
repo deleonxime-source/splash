@@ -1,0 +1,59 @@
+.splash {
+  height: 100vh;
+  width: 100%;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: Arial, sans-serif;
+}
+
+.overlay {
+  background: rgba(0, 0, 0, 0.65);
+  padding: 50px;
+  border-radius: 15px;
+  text-align: center;
+  color: white;
+  max-width: 600px;
+}
+
+.title {
+  font-size: 42px;
+  letter-spacing: 2px;
+  margin-bottom: 10px;
+}
+
+.comingSoon {
+  font-size: 28px;
+  font-weight: bold;
+  color: #ffffff;
+  margin-bottom: 15px;
+}
+
+.subtitle {
+  font-size: 16px;
+  opacity: 0.9;
+  margin-bottom: 20px;
+}
+
+.roles {
+  text-align: left;
+  margin-bottom: 25px;
+  font-size: 14px;
+  opacity: 0.9;
+}
+
+.notifyBtn {
+  padding: 12px 20px;
+  border: none;
+  border-radius: 8px;
+  background: white;
+  color: black;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.notifyBtn:hover {
+  background: #ddd;
+}
